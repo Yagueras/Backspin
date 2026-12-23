@@ -1,2 +1,2 @@
 # Backspin
-An open source simple airsoft expense tracker
+A simple, open source airsoft expense tracker
